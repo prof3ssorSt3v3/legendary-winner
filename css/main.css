@@ -1,0 +1,226 @@
+@layer reset, layer;
+:root {
+  --hue: 90;
+  --radius: 1rem;
+  --fw-thin: 300;
+  --fw-reg: 500;
+  --fs-xl: 3rem;
+  --fs-lg: 2.4rem;
+  --fs-md: 1.8rem;
+  --fs-sm: 1.2rem;
+  --fs-xs: 1rem;
+}
+
+@layer reset {
+  /* Box sizing rules */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  /* Prevent font size inflation */
+  html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+    line-height: 1.5;
+  }
+
+  /* Remove default margin in favour of better control in authored CSS */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  figure,
+  blockquote,
+  ol,
+  ul,
+  dl,
+  dd {
+    margin: 0 0 1.5rem;
+  }
+
+  /* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+  ul[role='list'],
+  ol[role='list'] {
+    list-style: none;
+  }
+
+  /* Set core body defaults */
+  body {
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  /* Set shorter line heights on headings and interactive elements */
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  label {
+    line-height: 1.1;
+  }
+
+  /* Balance text wrapping on headings */
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  /* A elements that don't have a class get default styles */
+  a:not([class]) {
+    text-decoration-skip-ink: auto;
+    color: #36bf7f;
+  }
+
+  a:not([class]):hover,
+  a:not([class]):focus-visible {
+    color: #d96666;
+  }
+
+  /* Make images easier to work with */
+  img,
+  picture,
+  svg {
+    max-width: 100%;
+    display: block;
+  }
+
+  svg {
+    fill: currentColor;
+  }
+
+  svg:not(:root) {
+    overflow: hidden;
+  }
+
+  /* Inherit fonts for inputs and buttons */
+  input,
+  button,
+  textarea,
+  select {
+    font-family: inherit;
+    font-size: inherit;
+  }
+
+  /* Update default button cursor to indicate interactivity */
+  button {
+    cursor: pointer;
+  }
+
+  /* Make sure textareas without a rows attribute are not tiny */
+  textarea:not([rows]) {
+    min-height: 10rem;
+  }
+
+  /* Anything that has been anchored to should have extra scroll margin */
+  :target {
+    scroll-margin-block: 3rem;
+  }
+
+  /* Remove all animations, transitions and smooth scroll for people that prefer not to see them */
+  @media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer layout {
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: var(--fw-thin);
+    color: hsl(var(--hue), 70%, 30%);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: var(--fw-reg);
+    margin: 0;
+  }
+  h1 {
+    font-size: var(--fs-xl);
+  }
+  h2 {
+    font-size: var(--fs-lg);
+  }
+  h3 {
+    font-size: var(--fs-md);
+  }
+  h4,
+  p,
+  li,
+  a {
+    font-size: var(--fs-sm);
+  }
+  header,
+  main,
+  footer {
+    padding: 1rem 2rem;
+  }
+  header {
+    background-color: hsl(var(--hue), 70%, 30%);
+    color: hsl(var(--hue), 70%, 90%);
+  }
+  .main__heading {
+    margin-block: 2rem;
+  }
+  .card {
+    padding: 0;
+    border-radius: var(--radius);
+    border: 1px solid hsl(var(--hue), 70%, 30%);
+    max-width: 300px;
+  }
+  .card__title {
+    background-color: hsl(var(--hue), 70%, 30%);
+    color: hsl(var(--hue), 70%, 90%);
+    border-top-right-radius: var(--radius);
+    border-top-left-radius: var(--radius);
+    padding: 1rem;
+    font-size: var(--fs-lg);
+  }
+  .card__image {
+    padding: 0;
+    margin: 0;
+
+    & img {
+      max-width: 100%;
+    }
+  }
+  .card__director {
+    padding: 1rem;
+    margin: 0;
+    font-size: var(--fs-md);
+  }
+  .card__year {
+    padding: 1rem;
+    margin: 0;
+    font-size: var(--fs-sm);
+  }
+
+  footer {
+    color: hsl(var(--hue), 30%, 30%);
+
+    p {
+      font-size: var(--fs-xs);
+    }
+  }
+}
