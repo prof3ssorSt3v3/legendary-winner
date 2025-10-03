@@ -9,6 +9,8 @@
   --fs-md: 1.8rem;
   --fs-sm: 1.2rem;
   --fs-xs: 1rem;
+
+  --card-width: 16rem;
 }
 
 @layer reset {
@@ -183,11 +185,27 @@
   .main__heading {
     margin-block: 2rem;
   }
+  .movies {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-inline: auto;
+    inline-size: calc(var(--card-width) + 3rem);
+  }
   .card {
     padding: 0;
     border-radius: var(--radius);
     border: 1px solid hsl(var(--hue), 70%, 30%);
-    max-width: 300px;
+    max-width: var(--card-width);
+    background-color: hsl(var(--hue), 70%, 90%);
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between; */
+  }
+  .card:hover {
+    box-shadow: 2px 2px 2px 2px hsla(var(--hue), 0%, 0%, 0.16);
+    /* x-offset y-offset blur-radius spread color */
   }
   .card__title {
     background-color: hsl(var(--hue), 70%, 30%);
@@ -195,7 +213,8 @@
     border-top-right-radius: var(--radius);
     border-top-left-radius: var(--radius);
     padding: 1rem;
-    font-size: var(--fs-lg);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-thin);
   }
   .card__image {
     padding: 0;
@@ -221,6 +240,17 @@
 
     p {
       font-size: var(--fs-xs);
+    }
+  }
+
+  @media screen and (min-width: 40rem) {
+    .movies {
+      width: calc(2 * var(--card-width) + 3rem);
+    }
+  }
+  @media screen and (min-width: 56rem) {
+    .movies {
+      width: calc(3 * var(--card-width) + 4rem);
     }
   }
 }
