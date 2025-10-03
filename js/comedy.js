@@ -1,0 +1,88 @@
+const comedyMovies = [
+  {
+    uuid: '1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p',
+    title: 'Superbad',
+    year: 2007,
+    director: 'Greg Mottola',
+    imageUrl: 'https://example.com/superbad.jpg',
+  },
+  {
+    uuid: '2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q',
+    title: 'The Hangover',
+    year: 2009,
+    director: 'Todd Phillips',
+    imageUrl: 'https://example.com/hangover.jpg',
+  },
+  {
+    uuid: '3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r',
+    title: 'Step Brothers',
+    year: 2008,
+    director: 'Adam McKay',
+    imageUrl: 'https://example.com/step-brothers.jpg',
+  },
+  {
+    uuid: '4d5e6f7g-8h9i-0j1k-2l3m-4n5o6p7q8r9s',
+    title: 'Anchorman: The Legend of Ron Burgundy',
+    year: 2004,
+    director: 'Adam McKay',
+    imageUrl: 'https://example.com/anchorman.jpg',
+  },
+  {
+    uuid: '5e6f7g8h-9i0j-1k2l-3m4n-5o6p7q8r9s0t',
+    title: 'Dumb and Dumber',
+    year: 1994,
+    director: 'Peter Farrelly',
+    imageUrl: 'https://example.com/dumb-and-dumber.jpg',
+  },
+  {
+    uuid: '6f7g8h9i-0j1k-2l3m-4n5o-6p7q8r9s0t1u',
+    title: 'Bridesmaids',
+    year: 2011,
+    director: 'Paul Feig',
+    imageUrl: 'https://example.com/bridesmaids.jpg',
+  },
+  {
+    uuid: '7g8h9i0j-1k2l-3m4n-5o6p-7q8r9s0t1u2v',
+    title: 'Tropic Thunder',
+    year: 2008,
+    director: 'Ben Stiller',
+    imageUrl: 'https://example.com/tropic-thunder.jpg',
+  },
+  {
+    uuid: '8h9i0j1k-2l3m-4n5o-6p7q-8r9s0t1u2v3w',
+    title: 'Zombieland',
+    year: 2009,
+    director: 'Ruben Fleischer',
+    imageUrl: 'https://example.com/zombieland.jpg',
+  },
+  {
+    uuid: '9i0j1k2l-3m4n-5o6p-7q8r-9s0t1u2v3w4x',
+    title: 'Shaun of the Dead',
+    year: 2004,
+    director: 'Edgar Wright',
+    imageUrl: 'https://example.com/shaun-of-the-dead.jpg',
+  },
+  {
+    uuid: '0j1k2l3m-4n5o-6p7q-8r9s-0t1u2v3w4x5y',
+    title: 'Mean Girls',
+    year: 2004,
+    director: 'Mark Waters',
+    imageUrl: 'https://example.com/mean-girls.jpg',
+  },
+  {
+    uuid: '1k2l3m4n-5o6p-7q8r-9s0t-1u2v3w4x5y6z',
+    title: 'The Grand Budapest Hotel',
+    year: 2014,
+    director: 'Wes Anderson',
+    imageUrl: 'https://example.com/grand-budapest.jpg',
+  },
+  {
+    uuid: '2l3m4n5o-6p7q-8r9s-0t1u-2v3w4x5y6z7a',
+    title: 'Napoleon Dynamite',
+    year: 2004,
+    director: 'Jared Hess',
+    imageUrl: 'https://example.com/napoleon-dynamite.jpg',
+  },
+];
+
+export { comedyMovies };
